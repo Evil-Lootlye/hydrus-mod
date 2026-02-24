@@ -1,0 +1,5 @@
+`python -m pip uninstall -y numpy opencv-python opencv-contrib-python`
+`python -m pip install "numpy<2"`
+`python -m pip install opencv-python`
+`python -m pip install --upgrade --force-reinstall "requests>=2.31" "urllib3<3"`
+`pip install mpv`
